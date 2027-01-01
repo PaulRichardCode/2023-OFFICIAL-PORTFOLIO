@@ -66,7 +66,7 @@ const Contact = () => {
           {" "}
           <ul className="flex justify-around items-center">
             <li>
-              <a href="https://twitter.com/YourShortEditor" target={"_blank"}>
+              <a href="https://x.com/RichyVFX" target={"_blank"}>
                 <FiTwitter className="text-gray-300/80 text-xl block md:hidden cursor-pointer  hover:text-cyan-300/80 hover:-translate-y-1 hover:transition duration-100" />
               </a>
             </li>
