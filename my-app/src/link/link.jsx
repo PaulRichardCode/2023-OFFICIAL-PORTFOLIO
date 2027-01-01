@@ -28,7 +28,7 @@ const Link = () => {
           </a>
         </li>
         <li>
-          <a href="https://framemasterrichard@gmail.com" target={"_blank"}>
+          <a href="mailto:framemasterrichard@gmail.com" target={"_blank"}>
             <FiMail className="text-cyan-300/80 text-xl md:block hidden cursor-pointer mb-7 hover:text-gray-300/80 hover:-translate-y-1 hover:transition duration-100" />
           </a>
         </li>

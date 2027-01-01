@@ -1,6 +1,7 @@
 import React from "react";
 
 import { FiGithub } from "react-icons/fi";
+import { FaTiktok } from "react-icons/fa";
 import { FiTwitter } from "react-icons/fi";
 import { FiLinkedin } from "react-icons/fi";
 import { FiInstagram } from "react-icons/fi";
@@ -84,13 +85,13 @@ const Contact = () => {
               </a>
             </li>
             <li>
-              <a href="https://paulrichardevs@gmail.com" target={"_blank"}>
+              <a href="mailto:paulrichardevs@gmail.com" target={"_blank"}>
                 <FiMail className="text-cyan-300/80 text-xl block md:hidden cursor-pointer hover:text-gray-300/80 hover:-translate-y-1 hover:transition duration-100" />
               </a>
             </li>
             <li>
               <a href="https://www.tiktok.com/@paulrichard.edits" target={"_blank"}>
-                <FiTiktok className="text-cyan-300/80 text-xl block md:hidden cursor-pointer hover:text-gray-300/80 hover:-translate-y-1 hover:transition duration-100" />
+                <FaTiktok className="text-cyan-300/80 text-xl block md:hidden cursor-pointer hover:text-gray-300/80 hover:-translate-y-1 hover:transition duration-100" />
               </a>
             </li>
           </ul>

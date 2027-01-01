@@ -100,8 +100,8 @@ export default function Project() {
   return (
     <MotionConfig reducedMotion="user">
       <section
-        id="projects"
-        className="overflow-hidden bg-slate-950 px-6 py-24 text-white sm:px-8 lg:py-32"
+        id="project"
+        className="overflow-hidden bg-black px-6 py-24 text-white sm:px-8 lg:py-32"
       >
         <div className="mx-auto max-w-6xl">
           <motion.header {...inView} variants={reveal}>
